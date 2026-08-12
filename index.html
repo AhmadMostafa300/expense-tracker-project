@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="assets/styles/app.css">
+  <script src="assets/scripts/vendor.js" defer></script>
+  <script src="assets/scripts/app.js" defer></script>
+</head>
+
+<body>
+
+  <main>
+
+    <h1>Expense Tracker</h1>
+
+    <section id="expense-form">
+
+      <div class="form-control">
+        <label for="expense-name">Expense Name</label>
+        <input type="text" id="expense-name">
+      </div>
+
+      <div class="form-control">
+        <label for="expense-amount">Amount</label>
+        <input type="number" id="expense-amount">
+      </div>
+
+      <button id="btn-add-expense">Add Expense</button>
+
+    </section>
+
+
+    <section id="expenses-section">
+
+      <h2>Expenses</h2>
+
+      <ul id="expenses-list">
+      </ul>
+      <button id="btn-delete-expense">delete last Expense</button>
+
+    </section>
+
+
+    <section id="total-section">
+
+      <h2>Total: <span id="total-amount">0</span> EGP</h2>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+const addButton=document.getElementById('btn-add-expense')
+const deleteButton=document.getElementById('btn-delete-expense')
+const currentExpenseName=document.getElementById("expense-name")
+const currentExpensePrice=document.getElementById("expense-amount")
+const expensesList=document.getElementById("expenses-list")
+let totalExpenses=document.getElementById("total-amount")
+const expensetItem=document.createElement("li")
